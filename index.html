@@ -4,273 +4,326 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Takbeerat Video - Download</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌑</text></svg>">
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap');
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
+        /* Continuous premium fluid background movement */
+        @keyframes liquidBg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes contentReveal {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #0f4c3a 0%, #1a6b52 50%, #0d3d2e 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            /* Premium deep oyster-slate and obsidian shifting gradient */
+            background: linear-gradient(-45deg, #090a0f, #11131a, #1a1d26, #0c0d12);
+            background-size: 400% 400%;
+            animation: liquidBg 15s ease infinite;
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 20px;
+            overflow-x: hidden;
         }
 
+        /* Precision-engineered dark glass container */
         .container {
-            background: #ffffff;
-            border-radius: 16px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
-            max-width: 600px;
+            background: rgba(17, 19, 26, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.7), 
+                        inset 0 1px 1px rgba(255, 255, 255, 0.05);
+            max-width: 520px;
             width: 100%;
-            padding: 40px;
+            padding: 55px 40px;
             text-align: center;
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            animation: contentReveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
 
+        /* Minimalist Premium Master Icon Accent */
         .header-icon {
             width: 80px;
             height: 80px;
-            background: linear-gradient(135deg, #0f4c3a, #1a8a65);
+            background: #ffffff;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 20px;
+            margin: 0 auto 30px;
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+            transition: transform 0.4s ease;
         }
 
         .header-icon svg {
-            width: 40px;
-            height: 40px;
-            fill: #ffffff;
+            width: 34px;
+            height: 34px;
+            fill: #090a0f;
+            margin-left: 2px; /* Visual centering for play triangle */
         }
 
+        /* High-End Industrial Typography */
         h1 {
-            color: #0f4c3a;
-            font-size: 28px;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #ffffff;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
             margin-bottom: 8px;
         }
 
         .subtitle {
-            color: #666;
-            font-size: 14px;
-            margin-bottom: 30px;
+            color: #697586;
+            font-size: 13px;
+            margin-bottom: 45px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
         }
 
         .download-section {
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 16px;
         }
 
+        /* Corporate Luxury Asset Link Cards */
         .download-card {
             display: flex;
             align-items: center;
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
             border-radius: 12px;
-            padding: 16px 20px;
+            padding: 20px 24px;
             text-decoration: none;
-            color: inherit;
-            transition: all 0.3s ease;
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
             cursor: pointer;
         }
 
+        /* Linear shine effect on hover */
+        .download-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.03), transparent);
+            transition: none;
+            z-index: 1;
+        }
+
+        .download-card:hover::before {
+            left: 100%;
+            transition: left 0.6s ease-in-out;
+        }
+
         .download-card:hover {
-            background: #e8f5f0;
-            border-color: #1a8a65;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(15, 76, 58, 0.15);
+            border-color: rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
         }
 
         .card-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 10px;
+            width: 46px;
+            height: 46px;
+            border-radius: 8px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-right: 15px;
+            margin-right: 18px;
             flex-shrink: 0;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            z-index: 2;
+            transition: all 0.3s ease;
         }
 
         .card-icon svg {
-            width: 24px;
-            height: 24px;
+            width: 22px;
+            height: 22px;
+            fill: #98a2b3;
+            transition: fill 0.3s ease;
         }
 
-        .card-icon.video {
-            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        .download-card:hover .card-icon {
+            background: #ffffff;
+            border-color: #ffffff;
         }
 
-        .card-icon.audio {
-            background: linear-gradient(135deg, #9b59b6, #8e44ad);
-        }
-
-        .card-icon.text {
-            background: linear-gradient(135deg, #3498db, #2980b9);
-        }
-
-        .card-icon svg {
-            fill: #ffffff;
+        .download-card:hover .card-icon svg {
+            fill: #090a0f;
         }
 
         .card-details {
             flex-grow: 1;
             text-align: left;
+            z-index: 2;
         }
 
         .card-details h3 {
-            font-size: 16px;
-            color: #2c3e50;
-            margin-bottom: 4px;
+            font-size: 15px;
+            color: #ffffff;
+            margin-bottom: 3px;
+            font-weight: 500;
         }
 
         .card-details p {
             font-size: 12px;
-            color: #7f8c8d;
+            color: #697586;
+            font-weight: 400;
         }
 
         .card-arrow {
             margin-left: 10px;
-            color: #bdc3c7;
-            transition: color 0.3s ease;
+            color: #475467;
+            z-index: 2;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .download-card:hover .card-arrow {
-            color: #1a8a65;
+            color: #ffffff;
+            transform: translateX(4px);
         }
 
+        /* Minimalist High-End Toast Notification */
         .toast {
             position: fixed;
-            bottom: 30px;
+            bottom: -100px;
             left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: #2c3e50;
-            color: #fff;
-            padding: 12px 24px;
+            transform: translateX(-50%);
+            background: #ffffff;
+            color: #090a0f;
+            padding: 14px 28px;
             border-radius: 8px;
-            font-size: 14px;
-            opacity: 0;
-            transition: all 0.4s ease;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
             z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
 
         .toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
+            bottom: 40px;
         }
 
         @media (max-width: 480px) {
             .container {
-                padding: 25px;
+                padding: 40px 20px;
             }
 
             h1 {
-                font-size: 22px;
+                font-size: 25px;
             }
 
             .download-card {
-                padding: 12px 15px;
-            }
-
-            .card-icon {
-                width: 40px;
-                height: 40px;
-            }
-
-            .card-icon svg {
-                width: 20px;
-                height: 20px;
+                padding: 16px 20px;
             }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <!-- Header -->
         <div class="header-icon">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path d="M8 5v14l11-7z"/>
             </svg>
         </div>
         <h1>Takbeerat Video</h1>
-        <p class="subtitle">Download video, audio, and text content</p>
+        <p class="subtitle">Digital Media Distribution</p>
 
-        <!-- Download Cards -->
         <div class="download-section">
-            <!-- Video Download -->
             <a href="takbeerat-video.mp4" download class="download-card">
-                <div class="card-icon video">
+                <div class="card-icon">
                     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
                     </svg>
                 </div>
                 <div class="card-details">
-                    <h3>Download Video</h3>
-                    <p>MP4 • Takbeerat Video</p>
+                    <h3>Download Video Asset</h3>
+                    <p>Format: MP4 / Master Studio File</p>
                 </div>
                 <div class="card-arrow">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                 </div>
             </a>
 
-            <!-- Audio Download -->
             <a href="takbeerat-audio.mp3" download class="download-card">
-                <div class="card-icon audio">
+                <div class="card-icon">
                     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55C7.79 13 6 14.79 6 17s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
                     </svg>
                 </div>
                 <div class="card-details">
-                    <h3>Download Audio</h3>
-                    <p>MP3 • Takbeerat Audio</p>
+                    <h3>Download Audio Core</h3>
+                    <p>Format: MP3 / High Fidelity Mix</p>
                 </div>
                 <div class="card-arrow">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                 </div>
             </a>
 
-            <!-- Text Copy -->
             <div class="download-card" onclick="copyText()">
-                <div class="card-icon text">
+                <div class="card-icon">
                     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
                     </svg>
                 </div>
                 <div class="card-details">
-                    <h3>Copy Text Content</h3>
-                    <p>Click to copy the Takbeerat text</p>
+                    <h3>Copy Text Manuscript</h3>
+                    <p>Format: UTF-8 / Standard Arabic Script</p>
                 </div>
                 <div class="card-arrow">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Toast Notification -->
-    <div class="toast" id="toast">Text copied to clipboard!</div>
+    <div class="toast" id="toast">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        Copied to Clipboard
+    </div>
 
     <script>
-        const takbeeratText = `اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، لَا إِلٰهَ إِلَّا اللهُ، اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ
-اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللهِ بُكْرَةً وَأَصِيلًا`;
+        const takbeeratText = `اللهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللهِ بُكْرَةً وَأَصِيلًا
 
+اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، لَا إِلٰهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، اللهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ`;
 
         function copyText() {
             navigator.clipboard.writeText(takbeeratText).then(() => {
                 showToast();
             }).catch(err => {
-                // Fallback for older browsers
                 const textarea = document.createElement('textarea');
                 textarea.value = takbeeratText;
                 textarea.style.position = 'fixed';
@@ -291,5 +344,5 @@
             }, 2500);
         }
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9fed3d088f7024d9',t:'MTc3OTMwMDAwMA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
